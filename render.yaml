@@ -9,6 +9,14 @@ services:
         value: production
       - key: APP_DEBUG
         value: "false"
+      - key: APP_URL
+        value: https://mr-chess-proyecto.onrender.com
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: SESSION_DRIVER
+        value: cookie
+      - key: CACHE_STORE
+        value: array
       - key: APP_KEY
         generateValue: true
       - key: DB_CONNECTION
