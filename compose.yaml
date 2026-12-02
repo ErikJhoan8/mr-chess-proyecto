@@ -4,6 +4,7 @@ services:
       context: .
       dockerfile: Dockerfile
     container_name: mrchess-app
+    command: ["php-fpm"]
     restart: unless-stopped
     environment:
       APP_ENV: production
